@@ -34,7 +34,7 @@ Hi, I'm Dylan
 ## About {#about}
 
 ::: prose
-I’m a **data and solutions engineer** with a background in social psychology. I build analytical software to solve people's problems and improve human-centered organizations. My primary role is data engineer at RMI to support people who work on climate goals and the clean energy transition. I build in the open and share what I learn.
+I’m a **data and solutions engineer** with a background in social psychology. I build software, products, and integrations to solve people's problems and improve human-centered organizations. My primary role is **data engineer at RMI** to support people who work on climate goals and the clean energy transition.
 :::
 
 ## Software {#software}
