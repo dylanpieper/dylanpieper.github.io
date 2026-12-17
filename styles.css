@@ -459,6 +459,19 @@ section.level3 > h3 {
   color: var(--accent);
 }
 
+/* In cards, a link sits among plain text, so it keeps a quiet underline at rest. */
+.software-card .title-link {
+  text-decoration: underline;
+  text-decoration-color: var(--muted);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.software-card .title-link:hover,
+.software-card .title-link:focus-visible {
+  text-decoration-color: currentColor;
+}
+
 /* The icon stays visible at rest rather than appearing on hover:
    a hidden affordance is no affordance on touch. */
 .index-link {
